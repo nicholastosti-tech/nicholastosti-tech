@@ -9,7 +9,7 @@ Part of the community team ([The Scripters Guild](https://wiki.thescriptersguild
 Project: [The-Scripters-Guild/Warzone](https://github.com/The-Scripters-Guild/Warzone) (listed on the team as TostEZ28).
 
 ## Game jam: Triad Drift
-Arcade space-combat game made in four days for the **2026 Epic AI MegaJam** (theme: Director's Cut, Unreal Engine 5.9), together with [Ryan Thomas](https://github.com/rthomas24). Lead a wing of three ships, cut between them like a director, land on alien worlds and board the enemy mothership on foot.
+Arcade space-combat game made in four days for the **2026 Epic AI MegaJam** (theme: Director's Cut, Unreal Engine 5.9), together with [Ryan (rthomas24)](https://github.com/rthomas24). Lead a wing of three ships, cut between them like a director, land on alien worlds and board the enemy mothership on foot.
 [Play on itch.io](https://rthomas24.itch.io/triad-drift) · [Trailer](https://www.youtube.com/watch?v=b0bGf0opTZs) · [Source](https://github.com/rthomas24/2026-epic-ai-megajam)
 
 ## Warhammer 40,000: Darktide mods
