@@ -8,6 +8,10 @@ I enjoy creating digital experiences for people to enjoy: game art and design, g
 Part of the community team ([The Scripters Guild](https://wiki.thescriptersguild.com/main/community/the-scripters-guild)) recreating the Halo 5 Warzone mode in Halo Infinite's Forge. I did the environment art for the **Skirmish at Darkstar** map.
 Project: [The-Scripters-Guild/Warzone](https://github.com/The-Scripters-Guild/Warzone) (listed on the team as TostEZ28).
 
+## Game jam: Triad Drift
+Arcade space-combat game made in four days for the **2026 Epic AI MegaJam** (theme: Director's Cut, Unreal Engine 5.9), together with [Ryan Thomas](https://github.com/rthomas24). Lead a wing of three ships, cut between them like a director, land on alien worlds and board the enemy mothership on foot.
+[Play on itch.io](https://rthomas24.itch.io/triad-drift) · [Trailer](https://www.youtube.com/watch?v=b0bGf0opTZs) · [Source](https://github.com/rthomas24/2026-epic-ai-megajam)
+
 ## Warhammer 40,000: Darktide mods
 Published on Nexus Mods (all live):
 
