@@ -17,7 +17,7 @@ Published on Nexus Mods (all live):
 
 | Mod | What it does |
 |---|---|
-| [Gameplay Medals](https://www.nexusmods.com/warhammer40kdarktide/mods/1803) | Medals, streaks and a career history for your missions, with original medal art ([source](https://github.com/nicholastosti-tech/darktide-streak-medals)) |
+| [Gameplay Medals](https://www.nexusmods.com/warhammer40kdarktide/mods/1803) | Medals, streaks and a career history for your missions, with original medal art ([source for all 5 mods](https://github.com/nicholastosti-tech/darktide-mods)) |
 | [Boss Call](https://www.nexusmods.com/warhammer40kdarktide/mods/1763) | Posts boss spawns to mission chat, color-coded and numbered per mission |
 | [Controller Plus](https://www.nexusmods.com/warhammer40kdarktide/mods/1767) | Rebind controller actions in Mod Options, with Xbox and PlayStation labels |
 | [Mission Music](https://www.nexusmods.com/warhammer40kdarktide/mods/1768) | Fills quiet mission moments with the game's own calm music |
