@@ -12,8 +12,5 @@ Project: [The-Scripters-Guild/Warzone](https://github.com/The-Scripters-Guild/Wa
 A Warhammer 40,000: Darktide mod that adds gameplay medals and streak tracking.
 Source: [darktide-streak-medals](https://github.com/nicholastosti-tech/darktide-streak-medals)
 
-### Phantom Virus (in development)
-An original ghost-catching game in Unreal Engine 5, currently in playtesting.
-
 ## Find me
 YouTube: [@TostEZ28](https://www.youtube.com/@TostEZ28)
